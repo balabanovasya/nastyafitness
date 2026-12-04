@@ -99,8 +99,8 @@ window.SITE_OVERRIDES = {
           "-10 кг"
         ],
         "quote": "ИЗ ОТЗЫВА: я забивала на самостоятельной попытки тренироваться, постоянно искала отговорки. Но когда тебе дают «пинок», то выбора нет. Но он нужен был только с самого начала, потом с нетерпением ждала тренировки.",
-        "imgBefore": "photos/cases-3-imgbefore-mx92ci0l.jpg",
-        "imgAfter": "photos/cases-3-imgafter-mx92cp9q.jpg"
+        "imgBefore": "photos/cases-3-imgbefore-mx92et00.jpg",
+        "imgAfter": "photos/cases-3-imgafter-mx92fb5z.jpg"
       },
       {
         "name": "Алина, 28 лет",
